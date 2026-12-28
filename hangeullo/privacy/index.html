@@ -100,7 +100,7 @@
   <h1>한글로 개인정보처리방침</h1>
 
   <p class="date">
-    시행일: 2026년 12월 21일 (변경: 5항 「진단 기록」 추가)
+    시행일: 2026년 12월 28일 (변경: 2항 「AI 번역」 추가)
   </p>
 
   <p>
@@ -132,8 +132,18 @@
   <h2>2. 번역</h2>
 
   <p>
-    번역은 휴대폰에 받아 둔 언어팩(Google ML Kit)으로 <strong>인터넷 없이 기기 안에서</strong>
-    이루어집니다. 번역할 글은 외부 서버로 전송되지 않습니다. 인터넷은 언어팩을 받을 때에만 사용합니다.
+    번역은 <strong>기기 안에서</strong> 이루어지며, 번역할 글은 외부 서버로 전송되지 않습니다.
+    방식은 두 가지이고 이용자가 고릅니다.
+  </p>
+
+  <ul>
+    <li><strong>Kit 번역:</strong> 휴대폰에 받아 둔 언어팩(Google ML Kit)으로 번역합니다.</li>
+    <li><strong>AI 번역:</strong> 휴대폰에 들어 있는 AI(Google Gemini Nano)로 번역하고, PDF의 요점을 정리합니다.
+      <strong>이 AI를 지원하는 휴대폰에서만</strong> 쓸 수 있습니다. 지원하지 않는 휴대폰은 Kit 번역을 씁니다.</li>
+  </ul>
+
+  <p>
+    인터넷은 언어팩이나 AI 모델을 받을 때와 4항의 진단 정보를 보낼 때에만 사용합니다.
   </p>
 
   <h2>3. 처리하는 정보</h2>
@@ -144,7 +154,7 @@
       <tr><td><strong>화면의 글자와 위치</strong></td><td>기기 안</td><td>번역문 표시</td><td>저장하지 않음</td></tr>
       <tr><td><strong>화면 사진</strong></td><td>기기 안</td><td>그림 속 글자 인식</td><td>저장하지 않음</td></tr>
       <tr><td><strong>진단 기록</strong> (켠 경우, 아래 5항)</td><td>기기 안 / 이용자가 고른 곳</td><td>번역 오류 고치기</td><td>이용자가 지울 때까지 기기에 보관</td></tr>
-      <tr><td><strong>앱 설정</strong> (크루즈 모드, 옮길 언어 등)</td><td>기기 안</td><td>설정 유지</td><td>앱 삭제 시 삭제</td></tr>
+      <tr><td><strong>앱 설정</strong> (크루즈 모드, 옮길 언어, 번역 방식 등)</td><td>기기 안</td><td>설정 유지</td><td>앱 삭제 시 삭제</td></tr>
       <tr><td><strong>진단 정보</strong> (아래 4항)</td><td>Google ML Kit</td><td>오류 진단·사용 분석</td><td>Google 정책에 따름</td></tr>
     </table>
   </div>
@@ -152,7 +162,7 @@
   <h2>4. Google ML Kit의 진단 정보</h2>
 
   <p>
-    앱이 사용하는 Google ML Kit(번역·언어 판별·글자 인식)은 기능 개선과 오류 진단을 위해
+    앱이 사용하는 Google ML Kit(번역·언어 판별·글자 인식·기기 안 AI)은 기능 개선과 오류 진단을 위해
     다음 정보를 Google로 전송할 수 있습니다: 기기 정보(기종·운영체제 버전), 앱 정보(패키지 이름·버전),
     성능 지표, 오류 코드, 설정한 언어, 설치별 식별자.
     <strong>화면의 글자나 번역 내용은 포함되지 않습니다.</strong>
@@ -186,7 +196,7 @@
     <table>
       <tr><th>권한</th><th>목적</th></tr>
       <tr><td><strong>접근성 서비스</strong></td><td>화면의 글자와 위치를 읽고, 화면 사진을 찍어 그림 속 글자를 인식</td></tr>
-      <tr><td><strong>인터넷</strong></td><td>언어팩 내려받기</td></tr>
+      <tr><td><strong>인터넷</strong></td><td>언어팩·AI 모델 내려받기</td></tr>
       <tr><td><strong>알림</strong></td><td>언어팩이 없을 때처럼 번역이 안 되는 이유 안내</td></tr>
     </table>
   </div>
@@ -237,7 +247,7 @@
     <p>Hangeullo (com.tour.screentranslate), provided by HermesTour Co., Ltd., overlays Korean translations on foreign-language text shown on the phone screen.</p>
     <ul>
       <li>The app uses the Android Accessibility Service to read on-screen text and its position, and takes screenshots to recognize text inside images. This is used only to draw translations in place, processed <strong>on the device</strong>, and <strong>never stored or transmitted</strong>. The app shows a disclosure and asks for consent before the permission is enabled.</li>
-      <li>Translation runs offline with Google ML Kit language packs. The internet is used only to download language packs.</li>
+      <li>Translation runs on the device, either with downloaded Google ML Kit language packs or, <strong>only on phones that support it</strong>, with on-device AI (Google Gemini Nano), which can also summarize a PDF page. The user chooses. Text is never sent to external servers. The internet is used only to download language packs or the AI model, and for the diagnostics below.</li>
       <li>Google ML Kit may send Google diagnostics (device and app information, performance metrics, error codes, selected languages, a per-installation identifier). It does not include screen text or translations. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
       <li>No accounts, no ads, no location, contacts or photos are collected. The company operates no server for this app.</li>
       <li>Contact: <a href="mailto:hermestour.eu@gmail.com">hermestour.eu@gmail.com</a></li>
